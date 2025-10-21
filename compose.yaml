@@ -16,7 +16,7 @@ services:
       DB_USER: asp
       DB_PASSWORD: asp
       DB_NAME: asp
-      ODOO_ADDONS: "/app/addons"
+      ODOO_ADDONS: "/app/asp_addons"
       ODOO_DATA: "/app/odoo-data"
       ODOO_CONFIG: "/app/.odoorc"
     restart: always
